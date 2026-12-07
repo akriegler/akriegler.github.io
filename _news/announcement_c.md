@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-05-08
+date: 2026-08-07
 inline: true
 related_posts: false
 ---
 
-As a part of [ICRA 2026](https://2026.ieee-icra.org/) and the [Future Fit Festival](https://www.waff.at/future-fit-festival/), the [Festival of Robots](https://www.roboterinwien.com/) will take place on the weekend of **May 30th/31st**, where we (AAS - AIT) will have multiple booths and large-scale autonomous machinery on display.
+A PhD research summary paper was accepted for oral presentation at the doctoral consortium of the [**ECCV26 ACVR workshop**](https://iplab.dmi.unict.it/acvr2026/index.html).

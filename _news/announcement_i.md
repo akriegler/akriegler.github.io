@@ -1,9 +1,8 @@
 ---
 layout: post
-date: 2026-04-27
+date: 2025-03-24
 inline: true
 related_posts: false
 ---
 
-Today is our [ICBINB workshop](https://sites.google.com/view/icbinb-2026) at **ICLR 2026** in Rio de Janeiro, focused on the shortcomings of LLMs. 
-Jennifer, Arno and Fan will be there in person!
+At the science fair [**Wiener Forschungsfest 2025**](https://www.tuwien.at/tu-wien/aktuelles/news/das-war-das-wiener-forschungsfest-2025) we (CVL - TU Wien) showcased our human pose imitation system w/ Pepper.

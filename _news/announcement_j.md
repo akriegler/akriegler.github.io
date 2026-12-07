@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2025-10-9
+date: 2024-10-23
 inline: true
 related_posts: false
 ---
- 
-Proceedings of our ICLR 2025 ICBINB workshop published in [**PMLR** volume 296](https://proceedings.mlr.press/v296/).
+
+**ACM THRI** has published our [review paper](https://dl.acm.org/doi/10.1145/3682074) on body movement imitation via robots .

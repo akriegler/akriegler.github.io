@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-04-07
+date: 2026-05-08
 inline: true
 related_posts: false
 ---
 
-A [comprehensive study](https://doi.org/10.1007/s11263-026-02770-x) on rotation representations for pose estimation of symmetric objects has been published in **IJCV**, as part of my PhD. [Sourcecode](https://github.com/akriegler/SARR). [Springer SharedIt](https://rdcu.be/fb3QU).
+The **ICRA 2026** ["Festival of Robots"](https://www.roboterinwien.com/) will take place on the weekend of May 30th/31s, where we (AAS - AIT) will have large-scale autonomous machinery on exhibition.
