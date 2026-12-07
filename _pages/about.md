@@ -19,7 +19,7 @@ social: true # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 7 # leave blank to include all the news in the `_news` folder
+  limit: # leave blank to include all the news in the `_news` folder
 
 ---
 I am a PhD Student in Computer Vision in the [CVL](https://cvl.tuwien.ac.at/) at [Technical University of Vienna (TU Wien)](https://www.tuwien.at/en/), 
