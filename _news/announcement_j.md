@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-**ACM THRI** has published our [review paper](https://dl.acm.org/doi/10.1145/3682074) on body movement imitation via robots .
+[**ACM THRI review paper**](https://dl.acm.org/doi/10.1145/3682074) on body movement imitation via robots has been published.
