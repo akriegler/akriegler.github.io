@@ -27,9 +27,9 @@ ieee_id: 37089156486 # your ieeexplore.ieee.org/author/id
 # lastfm_id: # your lastfm id
 # lattes_id: # your ID on Lattes (Brazilian Lattes CV)
 # leetcode_id: # your LeetCode id
-#letterboxd_id:
- # value: alberteinstein # your Letterboxd id
-  #logo: fa-brands fa-letterboxd # override with custom icon class
+letterboxd_id:
+  value: _Vindicate_ # your Letterboxd id
+  logo: fa-brands fa-letterboxd # override with custom icon class
 # linkedin_username: # your LinkedIn user name
 # mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 # medium_username: # your Medium username
@@ -52,7 +52,7 @@ scopus_id: 57220009394  # your profile on Scopus
 # whatsapp_number: # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 # wikidata_id: # your wikidata id
 # wikipedia_id: # your wikipedia id (Case sensitive)
-# work_url: https://publications.ait.ac.at/de/persons/andreas.kriegler # work page URL
+work_url: https://publications.ait.ac.at/de/persons/andreas.kriegler # work page URL
 # x_username: # your X handle
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 zotero_username: Vindicate223 # your zotero username
