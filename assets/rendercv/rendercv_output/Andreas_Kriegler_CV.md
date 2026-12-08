@@ -143,7 +143,7 @@ We are working on a robotic imitation system and corresponding publications for 
 
 *2022 – present*
 
-I joined the ICBINB initiative after the NeurIPS 2022 workshop. Our aim is to foster a community beyond benchmark climbing, specifically to provide a venue for negative results as well as introspective works. I helped organize the [2023 NeurIPS](https://sites.google.com/view/icbinb-2023) and [2025 ICLR](https://sites.google.com/view/icbinb-2025) workshops with them. Together with Prof. Neil Lawrence we publish outstanding works in the [Proceedings of Machine Learning Research series](Proceedings of Machine Learning Research).
+I joined the ICBINB initiative after the NeurIPS 2022 workshop. Our aim is to foster a community beyond benchmark climbing, specifically to provide a venue for negative results as well as introspective works. I helped organize the [2023 NeurIPS](https://sites.google.com/view/icbinb-2023), [2025 ICLR](https://sites.google.com/view/icbinb-2025) and [2026 ICLR](https://sites.google.com/view/icbinb-2026) workshops with them. Together with Prof. Neil Lawrence we publish outstanding works in the [Proceedings of Machine Learning Research series](Proceedings of Machine Learning Research).
 
 
 
@@ -162,7 +162,7 @@ I joined the ICBINB initiative after the NeurIPS 2022 workshop. Our aim is to fo
 
 - Journals: [IJCV](https://link.springer.com/journal/11263), [IJSR](https://link.springer.com/journal/12369), [IJCSS](https://sciendo.com/journal/IJCSS)
 
-- Conferences: [ICML](https://icml.cc/), [SIGGRAPH](https://www.siggraph.org/), [DAGM](https://www.dagm-gcpr.de/year/2023), [CVWW](https://www.tugraz.at/events/cvww2025/home), [ISPA](https://www.isispa.org/home), [ÖAGM](https://workshops.aapr.at/)
+- Conferences: [WACV](https://wacv.thecvf.com/), [ICML](https://icml.cc/), [SIGGRAPH](https://www.siggraph.org/), [DAGM](https://www.dagm-gcpr.de/year/2023), [CVWW](https://www.tugraz.at/events/cvww2025/home), [ISPA](https://www.isispa.org/home), [ÖAGM](https://workshops.aapr.at/)
 
 
 
