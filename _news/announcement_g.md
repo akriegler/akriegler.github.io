@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[**IJCV study**](https://doi.org/10.1007/s11263-026-02770-x) ([**Code**](https://github.com/akriegler/SARR)) on rotation representations for pose estimation of symmetric object has been published.
+[**IJCV study**](https://doi.org/10.1007/s11263-026-02770-x) on rotation representations for pose estimation of symmetric object has been published ([**Code**](https://github.com/akriegler/SARR)).
