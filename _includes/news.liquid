@@ -18,7 +18,8 @@
           <tr>
             <th scope="row" style="width: 20%">
               {% if item.date_display %}
-                {{ item.date_display | date: '%B %Y' }}
+                {% assign display_date = item.date_display | append: '-01' %}
+                {{ display_date | date: '%B %Y' }}
               {% else %}
                 {{ item.date | date: '%b %d, %Y' }}
               {% endif %}
