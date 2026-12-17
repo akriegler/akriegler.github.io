@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-A version of our [IJCV paper](https://doi.org/10.1007/s11263-026-02770-x) has been accepted at [**KEPAF 2027**](https://ipariexpo.hu/konferenciak/kepaf-2027/).
+Our work on the SARR rotation representation, published as a [IJCV paper](https://doi.org/10.1007/s11263-026-02770-x), has been accepted at [**KEPAF 2027**](https://kepaf.njszt.hu/kepaf2027/).
